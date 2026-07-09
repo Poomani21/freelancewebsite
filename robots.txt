@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap: add absolute URL once the site has a public domain, e.g.
+# Sitemap: https://your-domain.com/freelancher/sitemap.xml
